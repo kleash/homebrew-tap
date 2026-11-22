@@ -1,6 +1,6 @@
 cask "airsql" do
-  version "1.1.1"
-  sha256 "74bf37b4028d5abe337200cfaf5beb326884102bbaa29ceec47cf278de5bbd5f"
+  version "1.2.0"
+  sha256 "5ab2cfc65f73035f727e72caf1ab2af90e395ddf4a423a1a78c571d167dbb8f8"
 
   url "https://github.com/kleash/airsql/releases/download/v#{version}/AirSQL-#{version}.zip"
   name "AirSQL"
