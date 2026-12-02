@@ -1,6 +1,6 @@
 cask "airscp" do
-  version "2.0.7"
-  sha256 "70551221fc0b7ab730a7d38f30f0d6847fce8939c36be4b4f6b55e220b6e8604"
+  version "2.0.8"
+  sha256 "b69e0c729c8e93a0aaeca548fafe4b0f042bc34d3b9560f5ea3436a97354acf3"
 
   url "https://github.com/kleash/airscp/releases/download/v#{version}/AirSCP-#{version}.zip"
   name "AirSCP"
